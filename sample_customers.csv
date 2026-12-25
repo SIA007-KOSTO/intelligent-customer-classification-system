@@ -1,0 +1,5 @@
+company,contact_name,country,email,phone,customer_type,industry,products,status,risk_flags,next_follow_up,notes
+Example Trading Company,Example Contact,Bangladesh,contact@example.com,+880-000-0000,Importer,Packaging,"BOPP film, CPP film",Active,,2026-12-28,Replace with your authorised data
+Example Machinery Buyer,Example Buyer,UAE,buyer@example.com,+971-000-0000,Importer,Industrial machinery,"Injection molding machines, Generators",Active,,,Replace with your authorised data
+Example Food Importer,Example Importer,Pakistan,food@example.com,+92-000-0000,Importer,Food products,"Rice, Edible oil",Active,,,Replace with your authorised data
+Example Petroleum Trader,Example Trader,Saudi Arabia,oil@example.com,+966-000-0000,Both,Petroleum products,"Bitumen, Lubricants",Active,,,Replace with your authorised data

@@ -1,0 +1,35 @@
+reporter_code,reporter,partner_code,partner,year,flow_code,flow,cmd_code,commodity,value_usd_primaryValue,cif_value_usd,fob_value_usd,classification_code,customs_code,mot_code,partner2_code,is_reported,is_aggregate,legacy_estimation_flag,source_raw_file
+156,China,50,Bangladesh,2024,M,Imports,TOTAL,All commodities (TOTAL),1166664753.0,1166664753.0,,H6,C00,0,0,False,True,4,raw/china_reporter_2024_total_partners-50-699-586-784-682-524-144-704.json
+156,China,50,Bangladesh,2024,X,Exports,TOTAL,All commodities (TOTAL),22882074500.0,,22882074500.0,H6,C00,0,0,False,True,4,raw/china_reporter_2024_total_partners-50-699-586-784-682-524-144-704.json
+156,China,50,Bangladesh,2024,M,Imports,39,Plastics and articles thereof,18309744.0,18309744.0,,H6,C00,0,0,False,True,4,raw/china_reporter_bangladesh_2024_hs-chapters-39-84-85-52-61-62-54.json
+156,China,50,Bangladesh,2024,X,Exports,39,Plastics and articles thereof,1138679590.0,,1138679590.0,H6,C00,0,0,False,True,4,raw/china_reporter_bangladesh_2024_hs-chapters-39-84-85-52-61-62-54.json
+156,China,50,Bangladesh,2024,M,Imports,52,Cotton,79673687.0,79673687.0,,H6,C00,0,0,False,True,4,raw/china_reporter_bangladesh_2024_hs-chapters-39-84-85-52-61-62-54.json
+156,China,50,Bangladesh,2024,X,Exports,52,Cotton,2278230068.0,,2278230068.0,H6,C00,0,0,False,True,0,raw/china_reporter_bangladesh_2024_hs-chapters-39-84-85-52-61-62-54.json
+156,China,50,Bangladesh,2024,M,Imports,54,Man-made filaments,101809.0,101809.0,,H6,C00,0,0,False,True,4,raw/china_reporter_bangladesh_2024_hs-chapters-39-84-85-52-61-62-54.json
+156,China,50,Bangladesh,2024,X,Exports,54,Man-made filaments,1503934531.0,,1503934531.0,H6,C00,0,0,False,True,0,raw/china_reporter_bangladesh_2024_hs-chapters-39-84-85-52-61-62-54.json
+156,China,50,Bangladesh,2024,M,Imports,61,"Articles of apparel and clothing accessories, knitted or crocheted",188921856.0,188921856.0,,H6,C00,0,0,False,True,4,raw/china_reporter_bangladesh_2024_hs-chapters-39-84-85-52-61-62-54.json
+156,China,50,Bangladesh,2024,X,Exports,61,"Articles of apparel and clothing accessories, knitted or crocheted",55534675.0,,55534675.0,H6,C00,0,0,False,True,4,raw/china_reporter_bangladesh_2024_hs-chapters-39-84-85-52-61-62-54.json
+156,China,50,Bangladesh,2024,M,Imports,62,"Articles of apparel and clothing accessories, not knitted or crocheted",262264245.0,262264245.0,,H6,C00,0,0,False,True,4,raw/china_reporter_bangladesh_2024_hs-chapters-39-84-85-52-61-62-54.json
+156,China,50,Bangladesh,2024,X,Exports,62,"Articles of apparel and clothing accessories, not knitted or crocheted",102802477.0,,102802477.0,H6,C00,0,0,False,True,4,raw/china_reporter_bangladesh_2024_hs-chapters-39-84-85-52-61-62-54.json
+156,China,50,Bangladesh,2024,M,Imports,84,"Nuclear reactors, boilers, machinery and mechanical appliances; parts thereof",1503211.0,1503211.0,,H6,C00,0,0,False,True,4,raw/china_reporter_bangladesh_2024_hs-chapters-39-84-85-52-61-62-54.json
+156,China,50,Bangladesh,2024,X,Exports,84,"Nuclear reactors, boilers, machinery and mechanical appliances; parts thereof",2215937676.0,,2215937676.0,H6,C00,0,0,False,True,4,raw/china_reporter_bangladesh_2024_hs-chapters-39-84-85-52-61-62-54.json
+156,China,50,Bangladesh,2024,M,Imports,85,Electrical machinery and equipment and parts thereof,3633872.0,3633872.0,,H6,C00,0,0,False,True,4,raw/china_reporter_bangladesh_2024_hs-chapters-39-84-85-52-61-62-54.json
+156,China,50,Bangladesh,2024,X,Exports,85,Electrical machinery and equipment and parts thereof,2307911155.0,,2307911155.0,H6,C00,0,0,False,True,4,raw/china_reporter_bangladesh_2024_hs-chapters-39-84-85-52-61-62-54.json
+156,China,144,Sri Lanka,2024,M,Imports,TOTAL,All commodities (TOTAL),391804830.0,391804830.0,,H6,C00,0,0,False,True,4,raw/china_reporter_2024_total_partners-50-699-586-784-682-524-144-704.json
+156,China,144,Sri Lanka,2024,X,Exports,TOTAL,All commodities (TOTAL),4968694576.0,,4968694576.0,H6,C00,0,0,False,True,4,raw/china_reporter_2024_total_partners-50-699-586-784-682-524-144-704.json
+156,China,524,Nepal,2024,M,Imports,TOTAL,All commodities (TOTAL),37109333.0,37109333.0,,H6,C00,0,0,False,True,4,raw/china_reporter_2024_total_partners-50-699-586-784-682-524-144-704.json
+156,China,524,Nepal,2024,X,Exports,TOTAL,All commodities (TOTAL),2159980736.0,,2159980736.0,H6,C00,0,0,False,True,4,raw/china_reporter_2024_total_partners-50-699-586-784-682-524-144-704.json
+156,China,586,Pakistan,2024,M,Imports,TOTAL,All commodities (TOTAL),2815285918.0,2815285918.0,,H6,C00,0,0,False,True,4,raw/china_reporter_2024_total_partners-50-699-586-784-682-524-144-704.json
+156,China,586,Pakistan,2024,X,Exports,TOTAL,All commodities (TOTAL),20227896062.0,,20227896062.0,H6,C00,0,0,False,True,4,raw/china_reporter_2024_total_partners-50-699-586-784-682-524-144-704.json
+156,China,682,Saudi Arabia,2024,M,Imports,TOTAL,All commodities (TOTAL),57527490444.0,57527490444.0,,H6,C00,0,0,False,True,4,raw/china_reporter_2024_total_partners-50-699-586-784-682-524-144-704.json
+156,China,682,Saudi Arabia,2024,X,Exports,TOTAL,All commodities (TOTAL),50045321813.0,,50045321813.0,H6,C00,0,0,False,True,4,raw/china_reporter_2024_total_partners-50-699-586-784-682-524-144-704.json
+156,China,699,India,2024,M,Imports,TOTAL,All commodities (TOTAL),17998906339.0,17998906339.0,,H6,C00,0,0,False,True,4,raw/china_reporter_2024_total_partners-50-699-586-784-682-524-144-704.json
+156,China,699,India,2024,X,Exports,TOTAL,All commodities (TOTAL),120463271143.0,,120463271143.0,H6,C00,0,0,False,True,4,raw/china_reporter_2024_total_partners-50-699-586-784-682-524-144-704.json
+156,China,704,Viet Nam,2024,M,Imports,TOTAL,All commodities (TOTAL),98691796812.0,98691796812.0,,H6,C00,0,0,False,True,4,raw/china_reporter_2024_total_partners-50-699-586-784-682-524-144-704.json
+156,China,704,Viet Nam,2024,X,Exports,TOTAL,All commodities (TOTAL),161851260645.0,,161851260645.0,H6,C00,0,0,False,True,4,raw/china_reporter_2024_total_partners-50-699-586-784-682-524-144-704.json
+156,China,784,United Arab Emirates,2024,M,Imports,TOTAL,All commodities (TOTAL),36283297817.0,36283297817.0,,H6,C00,0,0,False,True,4,raw/china_reporter_2024_total_partners-50-699-586-784-682-524-144-704.json
+156,China,784,United Arab Emirates,2024,X,Exports,TOTAL,All commodities (TOTAL),65592681317.0,,65592681317.0,H6,C00,0,0,False,True,4,raw/china_reporter_2024_total_partners-50-699-586-784-682-524-144-704.json
+699,India,50,Bangladesh,2024,M,Imports,TOTAL,All commodities (TOTAL),1861918144.156,1861918144.156,,H6,C00,0,0,False,True,0,raw/india_reporter_bangladesh_2024_total_mirror.json
+699,India,50,Bangladesh,2024,X,Exports,TOTAL,All commodities (TOTAL),11317821377.763,,11317821377.763,H6,C00,0,0,False,True,4,raw/india_reporter_bangladesh_2024_total_mirror.json
+586,Pakistan,50,Bangladesh,2024,M,Imports,TOTAL,All commodities (TOTAL),46009490.771,46009490.771,,H6,C00,0,0,False,True,4,raw/pakistan_reporter_bangladesh_2024_total_mirror.json
+586,Pakistan,50,Bangladesh,2024,X,Exports,TOTAL,All commodities (TOTAL),778114978.317,,778114978.317,H6,C00,0,0,False,True,4,raw/pakistan_reporter_bangladesh_2024_total_mirror.json

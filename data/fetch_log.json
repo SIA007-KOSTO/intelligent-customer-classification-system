@@ -1,0 +1,107 @@
+[
+  {
+    "label": "china_reporter_2024_total_partners-50-699-586-784-682-524-144-704",
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=156&partnerCode=50%2C699%2C586%2C784%2C682%2C524%2C144%2C704&period=2024&flowCode=M%2CX&cmdCode=TOTAL&partner2Code=0&motCode=0&customsCode=C00&maxRecords=500",
+    "status": 200,
+    "count": 16,
+    "error": ""
+  },
+  {
+    "label": "bangladesh_reporter_2024_total_partners-156-699-586",
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=50&partnerCode=156%2C699%2C586&period=2024&flowCode=M%2CX&cmdCode=TOTAL&partner2Code=0&motCode=0&customsCode=C00&maxRecords=500",
+    "status": 200,
+    "count": 0,
+    "error": ""
+  },
+  {
+    "label": "fallback_50_partner-156_2023_total",
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=50&partnerCode=156&period=2023&flowCode=M%2CX&cmdCode=TOTAL&partner2Code=0&motCode=0&customsCode=C00&maxRecords=500",
+    "status": 200,
+    "count": 0,
+    "error": ""
+  },
+  {
+    "label": "fallback_50_partner-156_2022_total",
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=50&partnerCode=156&period=2022&flowCode=M%2CX&cmdCode=TOTAL&partner2Code=0&motCode=0&customsCode=C00&maxRecords=500",
+    "status": 200,
+    "count": 0,
+    "error": ""
+  },
+  {
+    "label": "fallback_50_partner-586_2023_total",
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=50&partnerCode=586&period=2023&flowCode=M%2CX&cmdCode=TOTAL&partner2Code=0&motCode=0&customsCode=C00&maxRecords=500",
+    "status": 200,
+    "count": 0,
+    "error": ""
+  },
+  {
+    "label": "fallback_50_partner-586_2022_total",
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=50&partnerCode=586&period=2022&flowCode=M%2CX&cmdCode=TOTAL&partner2Code=0&motCode=0&customsCode=C00&maxRecords=500",
+    "status": 200,
+    "count": 0,
+    "error": ""
+  },
+  {
+    "label": "fallback_50_partner-699_2023_total",
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=50&partnerCode=699&period=2023&flowCode=M%2CX&cmdCode=TOTAL&partner2Code=0&motCode=0&customsCode=C00&maxRecords=500",
+    "status": 200,
+    "count": 0,
+    "error": ""
+  },
+  {
+    "label": "fallback_50_partner-699_2022_total",
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=50&partnerCode=699&period=2022&flowCode=M%2CX&cmdCode=TOTAL&partner2Code=0&motCode=0&customsCode=C00&maxRecords=500",
+    "status": 200,
+    "count": 0,
+    "error": ""
+  },
+  {
+    "label": "china_reporter_bangladesh_2024_hs-chapters-39-84-85-52-61-62-54",
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=156&partnerCode=50&period=2024&flowCode=M%2CX&cmdCode=39%2C84%2C85%2C52%2C61%2C62%2C54&partner2Code=0&motCode=0&customsCode=C00&maxRecords=500",
+    "status": 200,
+    "count": 14,
+    "error": ""
+  },
+  {
+    "label": "bangladesh_reporter_china_2024_hs-chapters-39-84-85-52-61-62-54",
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=50&partnerCode=156&period=2024&flowCode=M%2CX&cmdCode=39%2C84%2C85%2C52%2C61%2C62%2C54&partner2Code=0&motCode=0&customsCode=C00&maxRecords=500",
+    "status": 200,
+    "count": 0,
+    "error": ""
+  },
+  {
+    "label": "bangladesh_reporter_china_2023_hs-chapters-39-84-85-52-61-62-54",
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=50&partnerCode=156&period=2023&flowCode=M%2CX&cmdCode=39%2C84%2C85%2C52%2C61%2C62%2C54&partner2Code=0&motCode=0&customsCode=C00&maxRecords=500",
+    "status": 200,
+    "count": 0,
+    "error": ""
+  },
+  {
+    "label": "bangladesh_reporter_china_2022_hs-chapters-39-84-85-52-61-62-54",
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=50&partnerCode=156&period=2022&flowCode=M%2CX&cmdCode=39%2C84%2C85%2C52%2C61%2C62%2C54&partner2Code=0&motCode=0&customsCode=C00&maxRecords=500",
+    "status": 200,
+    "count": 0,
+    "error": ""
+  },
+  {
+    "label": "probe_bangladesh_reporter_china_2023_total_no-customs-mot-filter",
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=50&partnerCode=156&period=2023&flowCode=M%2CX&cmdCode=TOTAL&maxRecords=500",
+    "status": 200,
+    "count": 0,
+    "error": ""
+  },
+  {
+    "label": "india_reporter_bangladesh_2024_total_mirror",
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=699&partnerCode=50&period=2024&flowCode=M%2CX&cmdCode=TOTAL&partner2Code=0&motCode=0&customsCode=C00&maxRecords=500",
+    "status": 200,
+    "count": 2,
+    "error": ""
+  },
+  {
+    "label": "pakistan_reporter_bangladesh_2024_total_mirror",
+    "url": "https://comtradeapi.un.org/public/v1/preview/C/A/HS?reporterCode=586&partnerCode=50&period=2024&flowCode=M%2CX&cmdCode=TOTAL&partner2Code=0&motCode=0&customsCode=C00&maxRecords=500",
+    "status": 200,
+    "count": 2,
+    "error": ""
+  }
+]

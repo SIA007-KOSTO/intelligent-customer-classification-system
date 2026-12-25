@@ -1,0 +1,6 @@
+company,direction,product,hs_code,hs_description,amount,currency,order_date,payment_status,notes
+Example Trading Company,Export,BOPP film,3920.20,Plates sheets and film of polymers of propylene,42000,USD,2026-12-01,Paid,Example row - replace with real authorised transactions
+Example Trading Company,Export,CPP film,3920.20,Plates sheets and film of polymers of propylene,31000,USD,2026-10-15,Paid,Example row
+Example Machinery Buyer,Export,Injection molding machines,8477.10,Injection-moulding machines for rubber/plastics,85000,USD,2026-11-20,Partial,Example row
+Example Trading Company,Import,Rice,1006.30,Semi-milled or wholly milled rice,26000,USD,2026-11-05,Paid,Example row - hs_code may be left blank for catalogue products
+Example Machinery Buyer,Export,Bitumen,2713.20,Petroleum bitumen,48000,USD,2026-09-18,Pending,Example row

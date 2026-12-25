@@ -1,0 +1,4 @@
+# No third-party dependencies: the application uses only the Python
+# standard library (http.server, sqlite3, csv, hashlib, math, random).
+# This file is intentionally empty of packages so deployment platforms
+# that run "pip install -r requirements.txt" succeed with nothing to install.
